@@ -1,0 +1,33 @@
+<main class="shell">
+  <section class="intro" aria-labelledby="shell-title">
+    <p class="eyebrow">Native Federation host</p>
+    <h1 id="shell-title">Angular shell</h1>
+    <p class="summary">
+      This shell owns navigation and loads the remote application at runtime through the federation
+      manifest.
+    </p>
+
+    <dl class="version-grid">
+      <div>
+        <dt>Application</dt>
+        <dd>shell</dd>
+      </div>
+      <div>
+        <dt>@angular/core</dt>
+        <dd>{{ angularVersion }}</dd>
+      </div>
+      <div>
+        <dt>Remote source</dt>
+        <dd>http://localhost:4201/remoteEntry.json</dd>
+      </div>
+    </dl>
+
+    <nav aria-label="Shell navigation">
+      <a routerLink="/remote" routerLinkActive="active">Remote app</a>
+    </nav>
+  </section>
+
+  <section class="remote-slot" aria-label="Remote application outlet">
+    <router-outlet />
+  </section>
+</main>
