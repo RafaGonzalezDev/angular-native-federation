@@ -1,0 +1,17 @@
+{
+  "name": "angular-native-federation-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "npm@11.9.0",
+  "scripts": {
+    "start": "concurrently -k --names remote,shell --prefix-colors green,blue \"npm run start:remote\" \"npm run start:shell\"",
+    "start:remote": "npm --prefix remote-app start",
+    "start:shell": "npm --prefix shell start",
+    "build": "npm run build:remote && npm run build:shell",
+    "build:remote": "npm --prefix remote-app run build",
+    "build:shell": "npm --prefix shell run build"
+  },
+  "devDependencies": {
+    "concurrently": "9.2.1"
+  }
+}
