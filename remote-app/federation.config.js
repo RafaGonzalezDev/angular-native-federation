@@ -8,7 +8,19 @@ module.exports = withNativeFederation({
   },
 
   shared: {
-    ...shareAll({ singleton: true, strictVersion: true, requiredVersion: 'auto' }),
+    ...shareAll(
+      { singleton: true, strictVersion: true, requiredVersion: 'auto' },
+      {
+        overrides: {
+          lodash: {
+            singleton: false,
+            strictVersion: true,
+            requiredVersion: 'auto',
+            build: 'package',
+          },
+        },
+      },
+    ),
   },
 
   externals: ['@angular/*'],

@@ -30,6 +30,12 @@ module.exports = withNativeFederation({
       {
         overrides: {
           ...sharedAngularSingletons,
+          lodash: {
+            singleton: false,
+            strictVersion: true,
+            requiredVersion: 'auto',
+            build: 'package',
+          },
         },
       },
     ),

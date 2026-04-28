@@ -1,5 +1,6 @@
 import { Component, VERSION } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import lodash from 'lodash';
 
 @Component({
   selector: 'app-root',
@@ -9,4 +10,5 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly angularVersion = VERSION.full;
+  protected readonly lodashVersion = lodash.VERSION;
 }
